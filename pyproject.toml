@@ -1,0 +1,15 @@
+[project]
+name = "llm-reasoning"
+version = "0.1.0"
+description = "Zero-shot-CoT experiment framework for Imperial College report"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "hydra-core>=1.3",
+    "omegaconf>=2.3",
+    "ollama>=0.4",
+    "datasets>=3.0",
+    "matplotlib>=3.8",
+    "streamlit>=1.38",
+    "plotly>=5.18",
+]

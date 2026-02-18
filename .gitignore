@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+
+# uv
+uv.lock
+
+# Hydra outputs
+outputs/
+multirun/
+
+# Experiment results
+results/
+
+# OS
+.DS_Store
+
+# Reference Folders
+zero_shot_cot/
+local_docs/
