@@ -1,0 +1,6 @@
+# @package _global_
+# Llama2 7B with standard zero-shot prompting
+
+defaults:
+  - override /model: llama2_7b
+  - override /prompt: zero_shot

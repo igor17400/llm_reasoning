@@ -1,0 +1,12 @@
+defaults:
+  - model: gemma_2b
+  - prompt: zero_shot_cot
+  - optional experiment: null
+
+dataset:
+  name: gsm8k
+  split: test
+  sample_pct: 0.015  # ~20 questions from GSM8K test (1319 total)
+  seed: 42
+
+output_dir: results

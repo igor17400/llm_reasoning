@@ -1,0 +1,3 @@
+model_name: "gemma:2b"
+label: "Gemma 2B"
+params_b: 2

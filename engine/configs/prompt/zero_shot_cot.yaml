@@ -1,0 +1,3 @@
+strategy: "zero_shot_cot"
+reasoning_trigger: "Let's think step by step."
+answer_trigger: "Therefore, the answer (arabic numerals) is"

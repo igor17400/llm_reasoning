@@ -1,0 +1,3 @@
+model_name: "mistral:7b"
+label: "Mistral 7B"
+params_b: 7

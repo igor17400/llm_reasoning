@@ -1,0 +1,6 @@
+# @package _global_
+# Mistral 7B with standard zero-shot prompting
+
+defaults:
+  - override /model: mistral_7b
+  - override /prompt: zero_shot

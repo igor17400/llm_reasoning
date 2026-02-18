@@ -1,0 +1,3 @@
+strategy: "zero_shot"
+reasoning_trigger: null
+answer_trigger: "The answer (arabic numerals) is"

@@ -1,0 +1,9 @@
+# @package _global_
+# Smoke test: Gemma 2B, zero-shot-CoT, ~3 questions
+
+defaults:
+  - override /model: gemma_2b
+  - override /prompt: zero_shot_cot
+
+dataset:
+  sample_pct: 0.005
